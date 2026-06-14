@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 160" width="100%" height="100%">
+  <!-- Shadow -->
+  <rect x="4" y="6" width="52" height="150" rx="8" fill="rgba(0,0,0,0.45)" filter="blur(4px)" />
+  
+  <!-- Main Frame -->
+  <rect x="6" y="8" width="48" height="144" rx="6" fill="#fbbf24" stroke="#d97706" stroke-width="2" />
+  
+  <!-- Front Windshield -->
+  <path d="M 8 16 L 52 16 L 50 24 L 10 24 Z" fill="#18181b" stroke="#27272a" stroke-width="1" />
+  <path d="M 12 17 L 48 17 L 46 22 L 14 22 Z" fill="url(#glass-grad)" />
+  
+  <!-- Side Windows -->
+  <!-- Left Side -->
+  <rect x="7" y="28" width="2" height="110" fill="#18181b" />
+  <line x1="7" y1="42" x2="9" y2="42" stroke="#fbbf24" stroke-width="1" />
+  <line x1="7" y1="58" x2="9" y2="58" stroke="#fbbf24" stroke-width="1" />
+  <line x1="7" y1="74" x2="9" y2="74" stroke="#fbbf24" stroke-width="1" />
+  <line x1="7" y1="90" x2="9" y2="90" stroke="#fbbf24" stroke-width="1" />
+  <line x1="7" y1="106" x2="9" y2="106" stroke="#fbbf24" stroke-width="1" />
+  <line x1="7" y1="122" x2="9" y2="122" stroke="#fbbf24" stroke-width="1" />
+  
+  <!-- Right Side -->
+  <rect x="51" y="28" width="2" height="110" fill="#18181b" />
+  <line x1="51" y1="42" x2="53" y2="42" stroke="#fbbf24" stroke-width="1" />
+  <line x1="51" y1="58" x2="53" y2="58" stroke="#fbbf24" stroke-width="1" />
+  <line x1="51" y1="74" x2="53" y2="74" stroke="#fbbf24" stroke-width="1" />
+  <line x1="51" y1="90" x2="53" y2="90" stroke="#fbbf24" stroke-width="1" />
+  <line x1="51" y1="106" x2="53" y2="106" stroke="#fbbf24" stroke-width="1" />
+  <line x1="51" y1="122" x2="53" y2="122" stroke="#fbbf24" stroke-width="1" />
+  
+  <!-- AC Units / Ventilation System -->
+  <rect x="18" y="44" width="24" height="26" rx="2" fill="#27272a" stroke="#3f3f46" stroke-width="1" />
+  <rect x="22" y="46" width="16" height="4" fill="#18181b" />
+  <rect x="22" y="54" width="16" height="4" fill="#18181b" />
+  <rect x="22" y="62" width="16" height="4" fill="#18181b" />
+  
+  <rect x="18" y="94" width="24" height="26" rx="2" fill="#27272a" stroke="#3f3f46" stroke-width="1" />
+  <rect x="22" y="96" width="16" height="4" fill="#18181b" />
+  <rect x="22" y="104" width="16" height="4" fill="#18181b" />
+  <rect x="22" y="112" width="16" height="4" fill="#18181b" />
+  
+  <!-- Front Marker Lights (Yellow) -->
+  <circle cx="12" cy="11" r="1.5" fill="#f59e0b" />
+  <circle cx="48" cy="11" r="1.5" fill="#f59e0b" />
+  
+  <!-- Rear Brake Lights (Red) -->
+  <rect x="10" y="150" width="8" height="2" fill="#ef4444" />
+  <rect x="42" y="150" width="8" height="2" fill="#ef4444" />
+
+  <defs>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+</svg>

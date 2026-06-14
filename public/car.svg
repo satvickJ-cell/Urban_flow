@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 100" width="100%" height="100%">
+  <!-- Shadow -->
+  <rect x="6" y="8" width="48" height="88" rx="12" fill="rgba(0,0,0,0.4)" filter="blur(4px)" />
+  
+  <!-- Main Chassis -->
+  <rect x="8" y="10" width="44" height="80" rx="10" fill="#f97316" stroke="#c2410c" stroke-width="2" />
+  
+  <!-- Hood Lines -->
+  <path d="M 16 30 L 16 14 Q 30 10 44 14 L 44 30" fill="none" stroke="#ea580c" stroke-width="1.5" />
+  <path d="M 22 25 L 22 15 Q 30 12 38 15 L 38 25" fill="none" stroke="#ea580c" stroke-width="1" />
+  
+  <!-- Front Windshield -->
+  <path d="M 12 35 L 48 35 L 42 50 L 18 50 Z" fill="url(#glass-grad)" stroke="#1e293b" stroke-width="1.5" />
+  
+  <!-- Roof / Sunroof -->
+  <rect x="16" y="50" width="28" height="24" rx="3" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+  <rect x="20" y="54" width="20" height="12" rx="2" fill="rgba(56,189,248,0.2)" stroke="#0284c7" stroke-width="1" />
+  
+  <!-- Rear Windshield -->
+  <path d="M 16 74 L 44 74 L 46 82 L 14 82 Z" fill="url(#glass-grad)" stroke="#1e293b" stroke-width="1.5" />
+  
+  <!-- Rear Spoiler -->
+  <rect x="6" y="86" width="48" height="6" rx="2" fill="#ea580c" stroke="#9a3412" stroke-width="1.5" />
+  
+  <!-- Side Mirrors -->
+  <path d="M 8 36 C 4 36 2 34 2 30 C 2 26 4 28 8 28 Z" fill="#18181b" />
+  <path d="M 52 36 C 56 36 58 34 58 30 C 58 26 56 28 52 28 Z" fill="#18181b" />
+  
+  <!-- LED Headlights -->
+  <ellipse cx="14" cy="12" rx="4" ry="2" fill="#ffffff" />
+  <ellipse cx="46" cy="12" rx="4" ry="2" fill="#ffffff" />
+  <circle cx="14" cy="12" r="1.5" fill="#38bdf8" />
+  <circle cx="46" cy="12" r="1.5" fill="#38bdf8" />
+  
+  <!-- Rear Taillights -->
+  <rect x="12" y="88" width="6" height="2" fill="#ef4444" />
+  <rect x="42" y="88" width="6" height="2" fill="#ef4444" />
+
+  <defs>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+</svg>
