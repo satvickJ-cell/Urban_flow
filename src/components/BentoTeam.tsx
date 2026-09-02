@@ -31,7 +31,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     accent: "text-rose-400"
   },
   {
-    name: "Sweyam",
+    name: "Satvick Sitharam",
     role: "Embedded Systems Engineer",
     focus: "Smart Relay Telemetry",
     bio: "Designed GPIO microcontroller interfaces translating solver decisions directly into solid-state hardware relays.",

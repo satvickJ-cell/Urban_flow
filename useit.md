@@ -29,7 +29,7 @@ We are building a web-based frontend prototype for a Smart Traffic Management Sy
   - Cost Estimate (₹50K - ₹2L approx).
   - Social Impact (Reduced accidents, faster emergency response).
   - Environmental Impact (Lower carbon emissions, greener mobility).
-- **6. Team Section:** A clean bento-box or grid displaying Team Urban Flow (Arya, Sweyam, Tanushree, Ganith, Shriya).
+- **6. Team Section:** A clean bento-box or grid displaying Team Urban Flow (Arya, Satvick, Tanushree, Ganith, Shriya).
 - **Global:** Smooth Framer Motion transitions between all states and scroll sections.
 
 **EXCLUDE:**
